@@ -3,30 +3,44 @@
 
 <head>
   <meta charset="utf-8" />
-  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>try{if(JSON.parse(localStorage.getItem('darkMode'))===true)document.documentElement.classList.add('dark')}catch(e){}</script>
   <meta name="google-site-verification" content="ktiuL6UbeuSrgpPxnLsDljlFt5j5Y9D-qjyTRZVmWn8" />
-  <meta name="theme-color" content="#000000" />
+  <meta name="theme-color" content="#c9d1d7" />
+  <meta name="author" content="Nneji Chidi Ben" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
 
   <title>Nneji Chidi Ben — Full-Stack &amp; Systems Engineer</title>
   <meta name="description"
     content="Portfolio of Nneji Chidi Ben. Full-Stack &amp; Systems Engineer (Backend Developer @ SkyGrid Tech) with 40+ live production websites and 89 published open-source packages." />
+  <link rel="canonical" href="https://benimaru.cv/" />
 
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_NG" />
+  <meta property="og:site_name" content="Nneji Chidi Ben" />
   <meta property="og:url" content="https://benimaru.cv/" />
   <meta property="og:title" content="Nneji Chidi Ben — Full-Stack &amp; Systems Engineer" />
   <meta property="og:description"
     content="40+ live production platforms, 89 published open-source packages, and cloud backend engineering at SkyGrid Tech." />
-  <meta property="og:image" content="https://benimaru.cv/og.png" />
+  <meta property="og:image" content="https://benimaru.cv/og-studio.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="Nneji Chidi Ben — Full-Stack &amp; Systems Engineer" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://benimaru.cv/og.png" />
+  <meta name="twitter:site" content="@Benimaru177" />
+  <meta name="twitter:title" content="Nneji Chidi Ben — Full-Stack &amp; Systems Engineer" />
+  <meta name="twitter:description" content="40+ live production platforms, 89 published open-source packages, and cloud backend engineering at SkyGrid Tech." />
+  <meta name="twitter:image" content="https://benimaru.cv/og-studio.png" />
+  <meta name="twitter:image:alt" content="Chidi Ben — Software. Systems. A human touch." />
 
-  <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.json" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Caveat:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
 
   <!-- Structured Data / JSON-LD -->
@@ -58,16 +72,19 @@
           "name": "Crawford University"
         },
         "knowsAbout": [
+          "Go",
+          "AWS Lambda",
+          "NestJS",
           "Rust",
-          "Tokio",
-          "Hyper",
-          "Golang",
           "Next.js",
+          "Astro",
           "TypeScript",
+          "Python",
+          "FastAPI",
           "Dart",
           "Flutter",
-          "Systems Architecture",
-          "Compilers",
+          "Cloudflare Workers",
+          "PostgreSQL",
           "WebAssembly",
           "Docker"
         ]
@@ -77,7 +94,7 @@
         "@id": "https://benimaru.cv/#website",
         "url": "https://benimaru.cv/",
         "name": "Nneji Chidi Ben — Portfolio & Engineering Practice",
-        "description": "Portfolio of Nneji Chidi Ben. Full-Stack & Systems Engineer with 40+ live production platforms and 89 published packages.",
+        "description": "40+ live production platforms, 89 published open-source packages, and cloud backend engineering at SkyGrid Tech.",
         "publisher": {
           "@id": "https://benimaru.cv/#person"
         }
@@ -87,9 +104,10 @@
   </script>
 </head>
 
-<body class="bg-[#fafafa] dark:bg-[#09090b] text-neutral-900 dark:text-neutral-100 antialiased selection:bg-neutral-900 selection:text-white dark:selection:bg-white dark:selection:text-neutral-900">
+<body>
   <noscript>You need to enable JavaScript to view this portfolio.</noscript>
   <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

@@ -248,27 +248,8 @@ export const technicalCompetencies = [
 
 export const flagshipProjects = [
   {
-    id: "skygrid-spn",
-    index: "01",
-    title: "SkyGrid Tech — Servease Provider Network",
-    category: "Cloud Backend & Distributed Systems",
-    year: "2026",
-    tagline: "Serverless Go & NestJS microservices powering Servease on AWS.",
-    description:
-      "At SkyGrid Tech (AWS Advanced Consulting Partner), I build and harden the Servease Provider Network (SPN) Go microservice on AWS Lambda and maintain the core Servease NestJS backend, driving provider tiers, milestone rewards, payout recovery, and fraud controls.",
-    architecture: [
-      "Go Lambda service (chi, pgx, PostgreSQL via RDS Proxy) consuming job.completed events over SQS FIFO",
-      "Distributed per-client rate limiting across Lambda instances and hardened auth/fraud-suspension controls",
-      "NestJS core platform integration (TypeORM, Redis, Socket.IO) backed by CloudFormation & 600+ automated tests"
-    ],
-    tech: ["Go", "AWS Lambda", "SQS FIFO", "NestJS", "PostgreSQL", "CloudFormation"],
-    projectUrl: "https://www.skygridtech.org",
-    githubUrl: "",
-    badge: "Production · AWS Lambda"
-  },
-  {
     id: "djangors",
-    index: "02",
+    index: "01",
     title: "Djangors",
     category: "Systems & Web Framework",
     year: "2026",
