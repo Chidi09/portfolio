@@ -1,4 +1,5 @@
 import React from 'react';
+import { Cloud } from 'lucide-react';
 import {
   SiCloudflare,
   SiRust,
@@ -8,13 +9,14 @@ import {
   SiDocker,
   SiPostgresql,
   SiFlutter,
-  SiDart,
   SiNextdotjs,
   SiWebassembly,
   SiTailwindcss,
   SiRedis,
   SiSupabase,
-  SiLinux
+  SiLinux,
+  SiNestjs,
+  SiAstro
 } from 'react-icons/si';
 
 // Custom SVG for Paystack with dark/light mode compatibility
@@ -35,10 +37,37 @@ const BachsIcon = ({ className }) => (
 
 const techItems = [
   {
+    name: 'AWS Lambda',
+    role: 'Cloud & SQS FIFO',
+    icon: Cloud
+  },
+  {
     name: 'Cloudflare',
-    role: 'Edge & Workers',
+    role: 'Workers & D1',
     icon: SiCloudflare,
     cdnFallback: 'https://cdn.simpleicons.org/cloudflare'
+  },
+  {
+    name: 'Golang',
+    role: 'Microservices & CLI',
+    icon: SiGo,
+    cdnFallback: 'https://cdn.simpleicons.org/go'
+  },
+  {
+    name: 'NestJS',
+    role: 'Enterprise APIs',
+    icon: SiNestjs
+  },
+  {
+    name: 'Next.js',
+    role: 'App Router & RSC',
+    icon: SiNextdotjs,
+    cdnFallback: 'https://cdn.simpleicons.org/nextdotjs'
+  },
+  {
+    name: 'Astro',
+    role: 'Edge Static & Islands',
+    icon: SiAstro
   },
   {
     name: 'Paystack',
@@ -59,21 +88,15 @@ const techItems = [
   },
   {
     name: 'Python',
-    role: 'FastAPI & NumPy',
+    role: 'FastAPI & AI',
     icon: SiPython,
     cdnFallback: 'https://cdn.simpleicons.org/python'
   },
   {
     name: 'TypeScript',
-    role: 'Strict Typing',
+    role: 'Strict Typing & Zod',
     icon: SiTypescript,
     cdnFallback: 'https://cdn.simpleicons.org/typescript'
-  },
-  {
-    name: 'Golang',
-    role: 'Microservices',
-    icon: SiGo,
-    cdnFallback: 'https://cdn.simpleicons.org/go'
   },
   {
     name: 'Docker',
@@ -98,12 +121,6 @@ const techItems = [
     role: 'In-Browser Core',
     icon: SiWebassembly,
     cdnFallback: 'https://cdn.simpleicons.org/webassembly'
-  },
-  {
-    name: 'Next.js',
-    role: 'Edge SSR Router',
-    icon: SiNextdotjs,
-    cdnFallback: 'https://cdn.simpleicons.org/nextdotjs'
   },
   {
     name: 'Redis',

@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, FileDown } from "lucide-react";
 import profilePic from "../59f8ca04-460f-4995-bd3d-96ab2b52648a.jpeg";
 
 const Hero = ({ personalData, scrollToSection }) => {
@@ -23,8 +23,8 @@ const Hero = ({ personalData, scrollToSection }) => {
           {/* Left Column: Headline, Bio & CTAs */}
           <div className="lg:col-span-8">
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-light tracking-tight text-neutral-950 dark:text-white leading-[1.08] mb-8">
-              Architecting <span className="font-serif italic font-normal">resilient</span> backends <br className="hidden sm:inline" />
-              &amp; precision web systems.
+              Engineering <span className="font-serif italic font-normal">scalable</span> backends <br className="hidden sm:inline" />
+              &amp; full-stack platforms.
             </h1>
 
             <p className="text-base sm:text-lg text-neutral-600 dark:text-neutral-400 font-normal leading-relaxed max-w-2xl mb-10">
@@ -40,6 +40,15 @@ const Hero = ({ personalData, scrollToSection }) => {
                 <span>Selected Case Studies</span>
                 <ArrowDown className="w-3.5 h-3.5 group-hover:translate-y-0.5 transition-transform" />
               </button>
+
+              <a
+                href={personalData.cvUrl}
+                download="Nneji_Chidi_Ben_CV_Fullstack.pdf"
+                className="inline-flex items-center gap-2 px-6 py-3.5 border border-neutral-300 dark:border-neutral-700 text-neutral-900 dark:text-white font-mono text-xs uppercase tracking-wider hover:border-neutral-950 dark:hover:border-white transition-colors"
+              >
+                <FileDown className="w-3.5 h-3.5" />
+                <span>Download CV</span>
+              </a>
 
               <a
                 href={`mailto:${personalData.email}`}
@@ -94,7 +103,7 @@ const Hero = ({ personalData, scrollToSection }) => {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pt-12 mt-4 border-t border-neutral-200/60 dark:border-neutral-800/60 font-mono">
           {personalData.metrics.map((m, idx) => (
             <div key={idx} className="space-y-1">
-              <div className="text-2xl sm:text-3xl font-light text-neutral-950 dark:text-white">
+              <div className="text-xl sm:text-2xl lg:text-3xl font-light text-neutral-950 dark:text-white whitespace-nowrap">
                 {m.value}
               </div>
               <div className="text-[11px] uppercase tracking-wider text-neutral-500">

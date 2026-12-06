@@ -32,7 +32,7 @@ const ProjectArchive = () => {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 pb-6 border-b border-neutral-200 dark:border-neutral-800">
           <div>
             <div className="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-3">
-              Section 03 // Complete Project Index
+              Section 04 // Complete Project Index
             </div>
             <h2 className="text-3xl sm:text-4xl font-light text-neutral-950 dark:text-white tracking-tight">
               Production <span className="font-serif italic font-normal">Archive</span>
@@ -62,21 +62,31 @@ const ProjectArchive = () => {
             ))}
           </div>
 
-          {/* Search Box */}
-          <div className="relative min-w-[220px]">
-            <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-neutral-400 pointer-events-none" />
-            <input
-              type="text"
-              placeholder="Search stack, title..."
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-8 pr-3 py-1.5 font-mono text-xs bg-transparent border border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-white placeholder:text-neutral-400 focus:outline-none focus:border-neutral-950 dark:focus:border-white transition-colors"
-            />
+          {/* Search Box & Live Counter */}
+          <div className="flex items-center gap-3 shrink-0">
+            <span className="hidden xl:inline-block font-mono text-[11px] text-neutral-500 whitespace-nowrap">
+              {filteredProjects.length} / {allProjects.length} shipped
+            </span>
+            <div className="relative min-w-[220px]">
+              <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-neutral-400 pointer-events-none" />
+              <input
+                type="text"
+                placeholder="Search stack, title..."
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                className="w-full pl-8 pr-3 py-1.5 font-mono text-xs bg-transparent border border-neutral-200 dark:border-neutral-800 text-neutral-900 dark:text-white placeholder:text-neutral-400 focus:outline-none focus:border-neutral-950 dark:focus:border-white transition-colors"
+              />
+            </div>
           </div>
         </div>
 
+        {/* Mobile/Tablet Count */}
+        <div className="mb-3 font-mono text-[11px] text-neutral-500 xl:hidden">
+          Showing {filteredProjects.length} of {allProjects.length} shipped projects
+        </div>
+
         {/* Tabular Archive */}
-        <div className="border border-neutral-200 dark:border-neutral-800 overflow-x-auto">
+        <div className="border border-neutral-200 dark:border-neutral-800 overflow-x-auto lg:overflow-visible">
           <table className="w-full text-left border-collapse">
             <thead>
               <tr className="border-b border-neutral-200 dark:border-neutral-800 font-mono text-[11px] uppercase tracking-widest text-neutral-500 bg-neutral-100/50 dark:bg-neutral-900/50">

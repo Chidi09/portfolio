@@ -9,7 +9,7 @@ const About = ({ personalData }) => {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 pb-6 border-b border-neutral-200 dark:border-neutral-800">
           <div>
             <div className="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-3">
-              Section 04 // Track Record & Foundation
+              Section 05 // Track Record &amp; Foundation
             </div>
             <h2 className="text-3xl sm:text-4xl font-light text-neutral-950 dark:text-white tracking-tight">
               Experience & <span className="font-serif italic font-normal">Practice</span>
@@ -62,11 +62,33 @@ const About = ({ personalData }) => {
                 >
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 border-b border-neutral-100 dark:border-neutral-800/80 pb-4">
                     <div>
-                      <h4 className="text-base font-medium text-neutral-950 dark:text-white font-sans">
-                        {item.role}
-                      </h4>
-                      <div className="text-xs font-mono text-neutral-500 mt-0.5">
-                        {item.company} · {item.location}
+                      <div className="flex items-center gap-2.5 flex-wrap">
+                        <h4 className="text-base font-medium text-neutral-950 dark:text-white font-sans">
+                          {item.role}
+                        </h4>
+                        {item.current && (
+                          <span className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider px-2 py-0.5 border border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
+                            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                            Current
+                          </span>
+                        )}
+                      </div>
+                      <div className="text-xs font-mono text-neutral-500 mt-0.5 flex items-center gap-1.5 flex-wrap">
+                        {item.companyUrl ? (
+                          <a
+                            href={item.companyUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 text-neutral-800 dark:text-neutral-200 hover:underline underline-offset-4"
+                          >
+                            <span>{item.company}</span>
+                            <ArrowUpRight className="w-3 h-3" />
+                          </a>
+                        ) : (
+                          <span>{item.company}</span>
+                        )}
+                        <span>·</span>
+                        <span>{item.location}</span>
                       </div>
                     </div>
                     <span className="font-mono text-xs text-neutral-400">

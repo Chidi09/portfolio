@@ -45,20 +45,33 @@ const VercelPreviewCard = ({ project }) => {
           />
         ) : (
           /* Fallback Architectural UI Frame */
-          <div className="w-full h-full p-6 flex flex-col justify-between font-mono text-xs text-neutral-300">
-            <div className="space-y-2">
-              <div className="text-neutral-500 text-[11px]">// Protocol State Machine</div>
-              <div className="text-base text-white font-serif italic">{project.title}</div>
-              <div className="text-neutral-400 text-[11px] max-w-sm">{project.tagline}</div>
-            </div>
-            <div className="grid grid-cols-2 gap-2 text-[10px]">
-              <div className="p-2 border border-neutral-800 rounded bg-neutral-950/60">
-                <span className="text-neutral-500">Target</span>
-                <div className="text-neutral-200 mt-0.5">{project.category}</div>
+          <div className="w-full h-full p-6 flex flex-col justify-between font-mono text-xs text-neutral-300 bg-neutral-950">
+            <div className="space-y-2.5">
+              <div className="flex items-center justify-between text-[11px] text-neutral-500">
+                <span>// Architecture Spec</span>
+                <span>{project.year}</span>
               </div>
-              <div className="p-2 border border-neutral-800 rounded bg-neutral-950/60">
-                <span className="text-neutral-500">Engine</span>
-                <div className="text-neutral-200 mt-0.5">{project.tech.slice(0, 2).join(" · ")}</div>
+              <div className="text-lg text-white font-serif italic">{project.title}</div>
+              <div className="text-neutral-400 text-[11px] leading-relaxed">{project.tagline}</div>
+            </div>
+            {project.architecture && project.architecture.length > 0 && (
+              <div className="space-y-1.5 border-y border-neutral-800/80 py-2.5 text-[10px] text-neutral-400">
+                {project.architecture.slice(0, 2).map((item, idx) => (
+                  <div key={idx} className="truncate">
+                    <span className="text-emerald-400 mr-1.5">&gt;</span>
+                    {item}
+                  </div>
+                ))}
+              </div>
+            )}
+            <div className="grid grid-cols-2 gap-2 text-[10px]">
+              <div className="p-2 border border-neutral-800 rounded bg-neutral-900/60">
+                <span className="text-neutral-500">Domain</span>
+                <div className="text-neutral-200 mt-0.5 truncate">{project.category}</div>
+              </div>
+              <div className="p-2 border border-neutral-800 rounded bg-neutral-900/60">
+                <span className="text-neutral-500">Stack</span>
+                <div className="text-neutral-200 mt-0.5 truncate">{project.tech.slice(0, 3).join(" · ")}</div>
               </div>
             </div>
           </div>
@@ -93,8 +106,8 @@ const VercelPreviewCard = ({ project }) => {
           </span>
         </div>
         <div className="flex items-center gap-2">
-          <span className="text-neutral-400">Commit:</span>
-          <span className="text-neutral-300">git::052f635</span>
+          <span className="text-neutral-400">Status:</span>
+          <span className="text-neutral-300">{project.badge || project.category}</span>
         </div>
       </div>
     </div>

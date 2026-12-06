@@ -14,7 +14,8 @@ const Contact = ({ personalData }) => {
     { label: 'GitHub', href: personalData.github },
     { label: 'LinkedIn', href: personalData.linkedin },
     { label: 'Twitter / X', href: personalData.twitter },
-    { label: 'WhatsApp', href: personalData.whatsapp }
+    { label: 'WhatsApp', href: personalData.whatsapp },
+    { label: 'Download Full-Stack CV (PDF)', href: personalData.cvUrl }
   ];
 
   return (
@@ -22,7 +23,7 @@ const Contact = ({ personalData }) => {
       <div className="max-w-6xl mx-auto px-6">
         {/* Section Header */}
         <div className="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-6">
-          Section 07 // Direct Inquiries
+          Section 08 // Direct Inquiries
         </div>
 
         <div className="max-w-3xl mb-12">

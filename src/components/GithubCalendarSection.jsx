@@ -16,7 +16,7 @@ const GithubCalendarSection = ({ darkMode }) => {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 pb-6 border-b border-neutral-200 dark:border-neutral-800">
           <div>
             <div className="font-mono text-xs uppercase tracking-widest text-neutral-500 mb-3">
-              Section 05 // Open Source Cadence
+              Section 06 // Open Source Cadence
             </div>
             <h2 className="text-3xl sm:text-4xl font-light text-neutral-950 dark:text-white tracking-tight">
               Commit <span className="font-serif italic font-normal">Telemetry</span>

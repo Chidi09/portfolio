@@ -74,7 +74,7 @@ async function generateOG() {
               fontWeight: 700
             }
           },
-          "NNEJI CHIDI BEN // LEAD SOFTWARE ENGINEER"
+          "NNEJI CHIDI BEN // FULL-STACK & SYSTEMS ENGINEER"
         )
       ),
       React.createElement(
@@ -101,7 +101,7 @@ async function generateOG() {
             boxShadow: "0 0 12px #10b981"
           }
         }),
-        React.createElement("span", null, "Available for Principal & Lead Roles")
+        React.createElement("span", null, "Backend Developer @ SkyGrid Tech")
       )
     ),
 
@@ -127,7 +127,7 @@ async function generateOG() {
             color: "#ffffff"
           }
         },
-        "Architecting resilient backends & precision web systems."
+        "Engineering cloud backends, packages & production web platforms."
       ),
       React.createElement(
         "div",
@@ -140,7 +140,7 @@ async function generateOG() {
             lineHeight: 1.45
           }
         },
-        "Systems programming, distributed architectures, and framework design. Creator of Djangors (Rust), Spryteo (WASM), Bloom Platform & Crush."
+        "40+ live production platforms, 89 published packages across crates.io, pub.dev, npm & Go. Creator of Djangors, Bloom, nextgin & Spryteo."
       ),
       React.createElement(
         "div",
@@ -163,7 +163,7 @@ async function generateOG() {
               fontWeight: 700
             }
           },
-          "Djangors (Rust · 32 Crates)"
+          "Djangors (43 Crates)"
         ),
         React.createElement(
           "div",
@@ -177,7 +177,7 @@ async function generateOG() {
               fontWeight: 700
             }
           },
-          "Spryteo (WASM)"
+          "Bloom (21 pub.dev)"
         ),
         React.createElement(
           "div",
@@ -191,7 +191,7 @@ async function generateOG() {
               fontWeight: 700
             }
           },
-          "Bloom (Flutter)"
+          "nextgin (Go + Next.js)"
         ),
         React.createElement(
           "div",
@@ -205,7 +205,7 @@ async function generateOG() {
               color: "#d4d4d8"
             }
           },
-          "Crush (Docker Alt)"
+          "40+ Live Platforms"
         ),
         React.createElement(
           "div",
@@ -219,7 +219,7 @@ async function generateOG() {
               color: "#d4d4d8"
             }
           },
-          "Finnitrex (UK)"
+          "SkyGrid Tech · AWS"
         )
       )
     ),
@@ -308,7 +308,7 @@ async function generateOG() {
           React.createElement("rect", { x: "3", y: "11", width: "18", height: "11", rx: "2", ry: "2" }),
           React.createElement("path", { d: "M7 11V7a5 5 0 0 1 10 0v4" })
         ),
-        React.createElement("span", null, "chidiportfolio.netlify.app")
+        React.createElement("span", null, "benimaru.cv")
       )
     )
   );

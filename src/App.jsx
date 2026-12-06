@@ -4,6 +4,7 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import TechCarousel from './components/TechCarousel';
 import Projects from './components/Projects';
+import Packages from './components/Packages';
 import ProjectArchive from './components/ProjectArchive';
 import About from './components/About';
 import GithubCalendarSection from './components/GithubCalendarSection';
@@ -54,6 +55,7 @@ const App = () => {
         <Hero personalData={personalData} scrollToSection={scrollToSection} />
         <TechCarousel />
         <Projects />
+        <Packages />
         <ProjectArchive />
         <About personalData={personalData} />
         <GithubCalendarSection darkMode={darkMode} />

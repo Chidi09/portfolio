@@ -23,6 +23,7 @@ const Header = ({ darkMode, setDarkMode, scrollToSection, activeSection }) => {
 
   const navItems = [
     { id: 'flagships', label: 'Case Studies' },
+    { id: 'packages', label: 'Packages' },
     { id: 'archive', label: 'Index' },
     { id: 'experience', label: 'Experience' },
     { id: 'activity', label: 'Activity' },
@@ -36,24 +37,24 @@ const Header = ({ darkMode, setDarkMode, scrollToSection, activeSection }) => {
         {/* Identity */}
         <button
           onClick={() => scrollToSection('hero')}
-          className="flex items-center gap-3 group text-left"
+          className="flex items-center gap-3 group text-left shrink-0"
         >
-          <span className="font-serif text-xl tracking-tight text-neutral-900 dark:text-white group-hover:opacity-70 transition-opacity">
+          <span className="font-serif text-xl tracking-tight text-neutral-900 dark:text-white group-hover:opacity-70 transition-opacity whitespace-nowrap">
             Chidi Ben
           </span>
-          <span className="hidden sm:inline-block font-mono text-[11px] text-neutral-500 uppercase tracking-wider border-l border-neutral-300 dark:border-neutral-700 pl-3">
-            Lead SWE
+          <span className="hidden xl:inline-block font-mono text-[11px] text-neutral-500 uppercase tracking-wider border-l border-neutral-300 dark:border-neutral-700 pl-3 whitespace-nowrap">
+            Full-Stack SWE
           </span>
         </button>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-8">
-          <ul className="flex items-center gap-6">
+        <nav className="hidden md:flex items-center gap-6">
+          <ul className="flex items-center gap-5">
             {navItems.map((item) => (
-              <li key={item.id}>
+              <li key={item.id} className="shrink-0">
                 <button
                   onClick={() => scrollToSection(item.id)}
-                  className={`text-xs font-mono uppercase tracking-wider transition-colors ${
+                  className={`text-xs font-mono uppercase tracking-wider whitespace-nowrap transition-colors ${
                     activeSection === item.id
                       ? 'text-neutral-950 dark:text-white font-medium underline underline-offset-8 decoration-neutral-400'
                       : 'text-neutral-500 hover:text-neutral-950 dark:hover:text-white'
@@ -67,9 +68,9 @@ const Header = ({ darkMode, setDarkMode, scrollToSection, activeSection }) => {
         </nav>
 
         {/* Right Details: Lagos Time + Theme Toggle + Connect + Mobile Menu Toggle */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 shrink-0">
           {/* Lagos Real-Time Clock */}
-          <div className="hidden lg:flex items-center gap-2 font-mono text-[11px] text-neutral-500">
+          <div className="hidden xl:flex items-center gap-2 font-mono text-[11px] text-neutral-500 whitespace-nowrap">
             <span className="inline-block w-1.5 h-1.5 rounded-full bg-neutral-900 dark:bg-neutral-100 animate-pulse" />
             <span>LOS {time || '12:00:00'}</span>
           </div>
@@ -84,6 +85,16 @@ const Header = ({ darkMode, setDarkMode, scrollToSection, activeSection }) => {
           >
             {darkMode ? <Sun className="w-4 h-4 stroke-[1.5]" /> : <Moon className="w-4 h-4 stroke-[1.5]" />}
           </button>
+
+          {/* CV Link */}
+          <a
+            href="/Nneji_Chidi_Ben_CV_Fullstack.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden sm:inline-flex items-center gap-1 font-mono text-xs uppercase tracking-wider px-3 py-1.5 border border-neutral-300 dark:border-neutral-700 text-neutral-800 dark:text-neutral-200 hover:border-neutral-950 dark:hover:border-white transition-colors"
+          >
+            CV
+          </a>
 
           {/* Quick CTA */}
           <button
